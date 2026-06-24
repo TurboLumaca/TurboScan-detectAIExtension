@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>TurboScan</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Intestazione con logo e badge BETA -->
+      <header class="header">
+        <div class="logo">
+          <span class="logoIcon">⚡</span>
+          <span class="logoText">TurboScan</span>
+          <span class="badge">BETA</span>
+        </div>
+      </header>
+
+      <!-- Vista mostrata quando manca il token -->
+      <section id="vistaOnboarding" class="card hidden">
+        <p class="onboardingMessage">
+          Per iniziare devi configurare il tuo token Hugging Face gratuito.
+        </p>
+        <button id="apriOnboarding" class="btnPrimary">Configura TurboScan</button>
+      </section>
+
+      <!-- Vista principale -->
+      <section id="vistaPrincipale" class="card hidden">
+        <!-- Score medio in grande -->
+        <div class="scoreBox">
+          <div id="scoreValore" class="scoreValore">—</div>
+          <div class="scoreLabel">probabilità AI media della pagina</div>
+        </div>
+
+        <!-- Toggle ON/OFF -->
+        <div class="toggleRow">
+          <span class="toggleLabel">Analisi pagina</span>
+          <label class="switch">
+            <input type="checkbox" id="toggleAnalisi" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Indicatore di stato -->
+        <div class="statoRow">
+          <span class="statoLabel">Stato:</span>
+          <span id="statoValore" class="statoValore">In attesa</span>
+        </div>
+
+        <!-- Barra di progresso -->
+        <div class="progressWrap">
+          <div class="progressBar">
+            <div id="progressFill" class="progressFill"></div>
+          </div>
+          <div id="progressTesto" class="progressTesto">0 / 0 paragrafi</div>
+        </div>
+
+        <!-- Pulsante reset -->
+        <button id="btnReset" class="btnSecondary">Reset colori</button>
+
+        <p class="hint">
+          💡 Suggerimento: seleziona del testo e fai tasto destro per
+          ispezionarlo con TurboScan.
+        </p>
+      </section>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

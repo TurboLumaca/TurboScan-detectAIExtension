@@ -1,0 +1,5 @@
+hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# Copia questo file in "token.txt" (stessa cartella) e incolla il tuo token
+# Hugging Face reale. token.txt è ignorato da git e non finisce su GitHub.
+# Il token serve solo ai test di integrazione (api.integration.test.js):
+# senza, quei test vengono saltati automaticamente.

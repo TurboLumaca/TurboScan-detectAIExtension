@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="onboarding.css" />
+    <title>Benvenuto in TurboScan</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Intestazione -->
+      <header class="hero">
+        <div class="logo">
+          <span class="logoIcon">⚡</span>
+          <span class="logoText">TurboScan</span>
+          <span class="badge">BETA</span>
+        </div>
+        <h1>Rileva il testo generato da AI, in tempo reale</h1>
+        <p class="subtitle">
+          TurboScan analizza automaticamente ogni pagina che visiti e colora i
+          paragrafi con una <strong>heatmap visiva</strong>: bianco per il testo
+          umano, rosso per quello probabilmente scritto da un'AI. Puoi anche
+          selezionare un testo e ispezionarlo con il tasto destro.
+        </p>
+      </header>
+
+      <!-- Spiegazione del token -->
+      <section class="why">
+        <h2>Perché serve un token Hugging Face?</h2>
+        <p>
+          TurboScan usa un modello di intelligenza artificiale gratuito ospitato
+          su <strong>Hugging Face</strong>. Per chiamare il modello senza costi
+          per nessuno, serve un token personale gratuito. Il token resta salvato
+          solo sul tuo browser (<code>chrome.storage.local</code>) e non viene
+          mai condiviso.
+        </p>
+      </section>
+
+      <!-- Tre step guidati -->
+      <section class="steps">
+        <!-- STEP 1 -->
+        <div class="step">
+          <div class="stepNum">1</div>
+          <div class="stepBody">
+            <h3>Crea un account gratuito</h3>
+            <p>Registrati su Hugging Face: è gratuito e richiede meno di un minuto.</p>
+            <button id="apriHuggingface" class="btnGhost">Apri huggingface.co</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step">
+          <div class="stepNum">2</div>
+          <div class="stepBody">
+            <h3>Genera un token di accesso</h3>
+            <p>
+              Vai su <strong>Settings &gt; Access Tokens &gt; New Token</strong>,
+              scegli il tipo <strong>Read</strong> e spunta
+              <strong>"Make calls to Inference Providers"</strong>, poi copia il
+              token generato.
+            </p>
+            <button id="apriTokens" class="btnGhost">Apri pagina Token</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step">
+          <div class="stepNum">3</div>
+          <div class="stepBody">
+            <h3>Incolla il tuo token</h3>
+            <p>Inserisci qui il token (inizia con <code>hf_</code>) e inizia subito.</p>
+            <input
+              type="password"
+              id="campoToken"
+              class="input"
+              placeholder="hf_xxxxxxxxxxxxxxxxxxxx"
+              autocomplete="off"
+            />
+            <div id="messaggioErrore" class="errore hidden"></div>
+            <button id="salvaToken" class="btnPrimary">Salva e inizia</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="onboarding.js"></script>
+  </body>
+</html>

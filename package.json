@@ -1,0 +1,12 @@
+{
+  "name": "turboscan-detect-ai-extension",
+  "version": "1.0.0",
+  "description": "Estensione Chrome che rileva il testo generato da AI nelle pagine web.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test Tests/*.test.js",
+    "test:unit": "node --test Tests/detector.unit.test.js",
+    "test:integration": "node --test Tests/api.integration.test.js"
+  }
+}

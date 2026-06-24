@@ -1,0 +1,6 @@
+# Token Hugging Face usato solo in locale per i test — MAI su GitHub.
+Tests/token.txt
+
+# Sistema / dipendenze
+.DS_Store
+node_modules/

@@ -1,0 +1,230 @@
+/* popup.css — stile dark mode professionale del popup di TurboScan. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+.container {
+  padding: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ---------- Header ---------- */
+.header {
+  margin-bottom: 14px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoIcon {
+  font-size: 20px;
+}
+
+.logoText {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #ff6b35, #ff3b3b);
+  padding: 2px 6px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: #16213e;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+/* ---------- Score ---------- */
+.scoreBox {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.scoreValore {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1;
+  color: #ff6b35;
+}
+
+.scoreLabel {
+  font-size: 11px;
+  color: #9aa0b5;
+  margin-top: 4px;
+}
+
+/* ---------- Toggle ---------- */
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.toggleLabel {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #2a2f4a;
+  border-radius: 26px;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: linear-gradient(135deg, #ff6b35, #ff3b3b);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* ---------- Stato ---------- */
+.statoRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.statoLabel {
+  color: #9aa0b5;
+}
+
+.statoValore {
+  font-weight: 600;
+  color: #ffd166;
+}
+
+/* ---------- Progresso ---------- */
+.progressWrap {
+  margin: 6px 0 14px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background: #2a2f4a;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff6b35, #ff3b3b);
+  transition: width 0.3s ease;
+}
+
+.progressTesto {
+  font-size: 11px;
+  color: #9aa0b5;
+  margin-top: 6px;
+  text-align: right;
+}
+
+/* ---------- Pulsanti ---------- */
+.btnPrimary,
+.btnSecondary {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, #ff6b35, #ff3b3b);
+  color: #fff;
+}
+
+.btnSecondary {
+  background: #2a2f4a;
+  color: #fff;
+}
+
+.btnPrimary:hover,
+.btnSecondary:hover {
+  opacity: 0.9;
+}
+
+.btnPrimary:active,
+.btnSecondary:active {
+  transform: scale(0.98);
+}
+
+/* ---------- Onboarding / hint ---------- */
+.onboardingMessage {
+  font-size: 13px;
+  color: #c5cae0;
+  margin-bottom: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.hint {
+  font-size: 11px;
+  color: #9aa0b5;
+  margin-top: 12px;
+  line-height: 1.4;
+}
